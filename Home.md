@@ -91,13 +91,15 @@ Two basic options exist for preparing the database.
 * For new users, a Full Install will be required. This install will create the schema needed for the application, load configuration data that is necessary (i.e. Reference and View data), as well as sample data (i.e. Projects and Artifacts).
 * For users upgrading from OSRMT and have an existing application schema (i.e. OSRMT version 01_50_mar28), an OSRMT Install will be necessary. This install will upgrade the database schema as well as modify existing data and insert new application data.
 Once the initial install of aNimble Platform is complete, for all future releases, Upgrade Installs will be used to modify the database.
+
 New, Full Install - Create New Schema and Load Data
 Open command prompt and in the <anp_home> directory, run the following:
 execute_database_scripts_install_new_anp.bat
 OSRMT Install - Upgrade Existing Schema and Load Data
 Open command prompt and in the <anp_home> directory, run the following:
 execute_database_scripts_install_from_osrmt.bat
-Upgrade Install > Upgrade Existing Schema and Load Data
+
+Upgrade Install - Upgrade Existing Schema and Load Data
 Open command prompt and in the <anp_home> directory, run the following to upgrade from the last release to the current release:
 execute_database_scripts_upgrade_anp_version.bat
 
@@ -127,7 +129,10 @@ To create the initial Search Index, click the Administration menu option, then c
 
 Custom Development with Grails
 Install Grails
-For those interested in performing custom aNimble Platform development of either Grails code or scripts may find it beneficial to install the Grails environment variables. See below for the Grails installation instructions. Currently, aNimble Platform has been deployed and tested on the following versions: Grails 2.1.1 •Create a GRAILS_HOME environment variable that points to the path where the Grails engine lives (eg C:\animble platform\grails-2.1.1 on Windows or ~/animble platform/grails-2.1.1 on Unix)
+For those interested in performing custom aNimble Platform development of either Grails code or scripts may find it beneficial to install the Grails environment variables. See below for the Grails installation instructions. Currently, aNimble Platform has been deployed and tested on the following versions:
+
+Grails 2.1.1
+* Create a GRAILS_HOME environment variable that points to the path where the Grails engine lives (eg C:\animble platform\grails-2.1.1 on Windows or ~/animble platform/grails-2.1.1 on Unix)
 * If the JAVA_HOME environment variable is not yet configured, create the JAVA_HOME environment variable that points to the path where Java is installed
 * Append a reference to the "bin" directory within the Grails directory to the PATH variable (eg %GRAILS_HOME%\bin on Windows or $GRAILS_HOME/bin on Unix). Note that, for Windows, both PATH and GRAILS_HOME must be defined at the same environment variable level (eg. 'System variables') rather than across environment variable levels (eg. PATH under 'System variables' and GRAILS_HOME under 'User variables')
 * Type "grails" at the command line, if a help message is displayed then development for Grails can begin.
