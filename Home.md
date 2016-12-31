@@ -2,13 +2,15 @@ Welcome to the aNimblePlatform wiki!
 
 Overview
 aNimble Platform is a 3-tier application consisting of a client interface which connects to a “J2EE Server”, and the server in turn connects to a database. The benefits of this configuration include the ability to support multiple clients including web browsers. In addition, the central database allows all clients to see the most up-to-date data, with no need for syncing. The use of multiple servers allows for larger institutions to introduce scalability and high availability options such as load balancers, application clustering and mirrored databases. Finally aNimble’s setup is secure by taking advantage of industry standard approaches for authorization and authentication such as SSL and password encryption as well as providing integration with common LDAP storage facilities.
+
 Installation This document consists of the following:
-•Instructions to install Java Development Kit
-•Install the database
-•◦SQL Server Database Setup Notes
-◦MySQL Database Setup Notes
-•Instructions to install aNimble Platform
-•Instructions for custom development on aNimble Platform
+* Instructions to install Java Development Kit
+* Install the database
+* SQL Server Database Setup Notes
+* MySQL Database Setup Notes
+* Instructions to install aNimble Platform
+* Instructions for custom development on aNimble Platform
+
 Install Java Development Kit (JDK)
 Go to java.sun.com, download and install the JDK. Currently, aNimble Platform has been deployed and tested on the following versions: jdk 1.6, jdk 1.5
 Install the database
