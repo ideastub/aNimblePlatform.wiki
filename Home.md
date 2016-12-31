@@ -6,7 +6,7 @@ aNimble Platform is a 3-tier application consisting of a client interface which 
 Installation This document consists of the following:
 * Instructions to install Java Development Kit
 * Install the database
-* SQL Server Database Setup Notes
+* * SQL Server Database Setup Notes
 * MySQL Database Setup Notes
 * Instructions to install aNimble Platform
 * Instructions for custom development on aNimble Platform
